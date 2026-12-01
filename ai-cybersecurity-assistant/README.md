@@ -55,7 +55,9 @@ Use the assistant for study and authorized lab learning. AI responses can be ina
 
 ## Screenshots
 
-Screenshots of the application running and displaying AI-generated cybersecurity explanations will be added here.
+- Application Startup: Shows the Cybersecurity Study Assistant running in PowerShell.
+- Error Handling: Shows how the application responds when an API key is missing.
+- Automated Tests: Shows the results of the three automated Python tests.
 
 ## Technologies Used
 
